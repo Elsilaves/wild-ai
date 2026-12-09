@@ -41,6 +41,7 @@ def main():
     # Create a unique scene name based on the current UTC time
     scene_name = datetime.now(timezone.utc).strftime("%Y-%m-%d_%H-%M-%S")
     tracks = {}
+    saved_crops = []
     best_result = None
     best_rank = (0,0.0)
     best_frame_number = None
@@ -149,7 +150,10 @@ def main():
 
         if track["crop"] is not None:
             filename = f"{scene_name}_animal_{track_id:02d}.jpg"
-            save_image(OUTPUT_DIR / "crops" / filename, track["crop"])
+            crop_path = OUTPUT_DIR / "crops" / filename
+            save_image(crop_path ,track["crop"])
+            saved_crops.append(crop_path)
+        return saved_crops
 
 if __name__ == "__main__":
     main()
