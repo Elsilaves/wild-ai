@@ -1,8 +1,8 @@
 .env
 __pycache__/
-docs/
 frames/crops/*.jpg
 frames/detections/*.jpg
+wild_ai.sqlite3
 
 !frames/crops/example_*.jpg
 !frames/detections/example_*.jpg
