@@ -11,6 +11,20 @@ Website: [madarles.hu](https://madarles.hu/)
 
 All rights to the original wildlife footage remain with their respective copyright holders.
 
+## Example Results
+
+### Wildlife Detection and Tracking
+
+![Wildlife Detection](frames/detections/example_2026-12-09_01-41-45.jpg)
+
+### Extracted Animal Crop
+
+![Animal Crop](frames/crops/example_2026-12-09_01-41-45_animal_01.jpg)
+
+### Species Classification and Model Comparison
+
+![Classification Results](frames/example_result/consol_result.png)
+
 ## Getting Started
 
 For system requirements, installation, environment configuration, and application usage, see the [Installation Guide](docs/INSTALLATION.md).
